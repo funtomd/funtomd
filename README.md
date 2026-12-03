@@ -4,6 +4,8 @@
 
 <h3 align="center">I failed at learning Japanese.<br>Building a trainer worked out better.</h3>
 
+<p align="center"><a href="https://kanji-flow.online"><img src="https://kanji-flow.online/new-logo.svg" alt="Kanji Flow" width="200"></a></p>
+
 [**Kanji Flow**](https://kanji-flow.online) is a trainer for Japanese you cannot get through by guessing: you draw the kanji by hand and the stroke order is checked; you say the word and it names the syllable you broke.
 
 <br>
