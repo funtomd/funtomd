@@ -44,8 +44,6 @@ The product's repository is closed. The product is not.
 
 #### 03 · EXPERIENCE
 
-<img src="assets/growth.png" alt="Growth: layout, e-commerce, enterprise CMS interfaces, an isomorphic React product, lead and architecture, own product with agentic systems." width="100%">
-
 **2018 — now · lead frontend, enterprise and public sector**
 
 - Frontend architecture, in new projects and in ones that have lived for years
