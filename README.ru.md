@@ -4,8 +4,6 @@
 
 <h3 align="center">Выучить японский я не смог.<br>Научить — получилось.</h3>
 
-<p align="center"><a href="https://kanji-flow.online"><img src="https://kanji-flow.online/favicon.svg" alt="Kanji Flow" width="56"></a></p>
-
 [**Kanji Flow**](https://kanji-flow.online) — тренажёр по японскому, который нельзя пройти угадыванием: иероглиф рисуется рукой и порядок черт проверяется; слово произносится вслух, и система называет слог, на котором ты сбился.
 
 <br>
