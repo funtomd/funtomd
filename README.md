@@ -6,11 +6,30 @@
 
 <p align="center"><a href="https://kanji-flow.online"><img src="https://kanji-flow.online/new-logo.svg" alt="Kanji Flow" width="200"></a></p>
 
-[**Kanji Flow**](https://kanji-flow.online) is a trainer for Japanese you cannot get through by guessing: you draw the kanji by hand and the stroke order is checked; you say the word and it names the syllable you broke.
+<p align="center">
+  <img src="https://img.shields.io/badge/experience-12%2B%20years-7C3AED?style=flat-square" alt="12+ years of experience">
+  <img src="https://img.shields.io/badge/focus-full--stack-7C3AED?style=flat-square" alt="Full-stack">
+  <img src="https://img.shields.io/badge/role-lead-7C3AED?style=flat-square" alt="Lead">
+</p>
 
 <br>
 
-#### 01 · THE PRODUCT
+#### 01 · ABOUT
+
+Twelve years in web. Started with layout at a small studio, went through shops on PHP and a CMS, then
+enterprise systems and public sector for the last eight years. Frontend architecture, migrations
+off legacy, teams of up to seven, and Node services when the screen needed a backend.
+
+I stayed hands-on through all of it: a lead who only reviews is a manager, and I would rather write
+the code.
+
+Now I build my own product and use agents as the workforce.
+
+<br>
+
+#### 02 · THE PRODUCT
+
+[**Kanji Flow**](https://kanji-flow.online) is a trainer for Japanese you cannot get through by guessing: you draw the kanji by hand and the stroke order is checked; you say the word and it names the syllable you broke.
 
 **Stroke order.** Drawn on a canvas; the order of strokes is checked, not whether the outline looks close.
 
@@ -22,7 +41,7 @@ The product's repository is closed. The product is not.
 
 <br>
 
-#### 02 · BUILDING WITH AGENTS
+#### 03 · BUILDING WITH AGENTS
 
 | Project | What it is |
 |---|---|
@@ -37,17 +56,21 @@ I set the plan. Agents write the routine code. I read what comes back and decide
 
 <br>
 
-#### 03 · THE PATH
+#### 04 · EXPERIENCE
 
-<img src="assets/timeline.png" alt="Scale, not stack: layout one page at a time, then whole e-commerce products, then interfaces for trading platforms, then dashboards with a lot of data, then my own product." width="100%">
+<img src="assets/timeline.png" alt="Scale, not stack: layout one page at a time, then whole e-commerce products, then interfaces for trading platforms, then dashboards with a lot of data, then an own product." width="100%">
 
-Started with layout at a small company, one page at a time. Then shops, then interfaces for trading platforms, then dashboards where a lot of data had to stay readable and fast. Each next product was bigger than the last, and the frameworks changed along the way (Vue, React, Angular) until they stopped being a question. What grew with each one was everything around the screen: the server, the schema, the deploy.
-
-Now the product is mine.
+| Period | Role | What |
+|---|---|---|
+| 2018 — now | Lead frontend · enterprise IT, public sector | Frontend architecture and AngularJS → Angular migration, teams up to seven, Node services alongside |
+| 2017 — 2018 | Frontend lead · team of four | Isomorphic React app on GraphQL and RxJS, moved to a PWA |
+| 2016 — 2017 | Frontend | Complex interfaces and components for a CMS platform, remote team |
+| 2015 — 2016 | Web developer | E-commerce on a CMS: custom components, dynamic UI |
+| 2014 — 2015 | Frontend | Layout from mockups, then WordPress and the first Node |
 
 <br>
 
-#### 04 · THE STACK
+#### 05 · THE STACK
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,php,vue,react,angular,nodejs,nestjs,postgres&theme=dark&perline=5" width="360" alt="HTML, CSS, PHP, Vue, React, Angular, Node.js, NestJS, PostgreSQL">
@@ -57,13 +80,13 @@ Now the product is mine.
 
 **Frontend:** Vue, React, Angular. Any of the three; the project picks, not my habit.
 
-**Backend and infrastructure:** Node, NestJS, PostgreSQL, and the deploy layer I run myself.
+**Backend and infrastructure:** Node, NestJS, PostgreSQL, RabbitMQ, Docker, and the deploy layer I run myself.
 
 **Agents:** my own harness. It writes the routine; I keep the plan and the review.
 
 <br>
 
-#### 05 · KANJI OF THE WEEK
+#### 06 · KANJI OF THE WEEK
 
 > ### 進
 >
