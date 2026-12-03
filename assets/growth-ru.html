@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Масштаб работы за двенадцать лет</title>
+<style>
+  /* ---------------------------------------------------------------
+     Русская версия growth.html: та же геометрия и та же типографика,
+     меняется только текст, а вместе с ним - положение станций, потому
+     что станции стоят под оптическим центром подписи.
+
+     Порядок важности
+       главное    растущее поле: высота = сколько системы на тебе,
+                  страты внутри = накопленные слои.
+       второе     шесть подписей эпох.
+       третье     годовая ось, точки-узлы, текстура страт.
+       акцент     один маяк на "сейчас".
+
+     Только годы из чисел. Ни компаний, ни размеров команд, ни процентов.
+
+     Токены: ink #0B0B0F, violet #7C3AED, lilac #A78BFA,
+             text #F3F1F8, muted #8C86A3. Два размера: 22 (корень и
+             подписи) и 19 (годовая ось, вес 400). Поле 56.
+     Ширины подписей (Segoe UI, 22px): 79.5 / 102.7 / 149.1 / 168.6 /
+     147.7 / 139.8; равные промежутки 22.5px по 900px контента.
+     --------------------------------------------------------------- */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #0B0B0F; }
+
+  #card {
+    position: relative;
+    width: 1012px;
+    height: 300px;
+    overflow: hidden;
+    font-size: 22px;
+    background:
+      linear-gradient(315deg, rgba(124,58,237,.16) 0%, rgba(124,58,237,.05) 28%, rgba(124,58,237,0) 58%),
+      linear-gradient(160deg, #0B0B0F 0%, #0E0B16 58%, #100A1E 100%);
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .art { display: block; position: absolute; inset: 0; }
+
+  .m {
+    position: absolute;
+    top: 28px;
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 500;
+    letter-spacing: -.01em;
+    white-space: nowrap;
+  }
+  .m1 { left:  56px;    color: #9A93AF; }
+  .m2 { left: 209.4px;  transform: translateX(-50%); color: #A79FBC; }
+  .m3 { left: 357.8px;  transform: translateX(-50%); color: #B4ACC8; }
+  .m4 { left: 539.2px;  transform: translateX(-50%); color: #C6BFD8; }
+  .m5 { left: 719.8px;  transform: translateX(-50%); color: #DCD6E8; }
+  .m6 { left: 956px;    transform: translateX(-100%); color: #F3F1F8; font-weight: 600; }
+
+  .y {
+    position: absolute;
+    top: 258px;
+    font-size: 19px;
+    line-height: 22px;
+    font-weight: 400;
+    letter-spacing: .04em;
+    color: #88819F;
+  }
+  .y1 { left:  95.8px;  transform: translateX(-50%); }
+  .y2 { left: 209.4px;  transform: translateX(-50%); }
+  .y3 { left: 357.8px;  transform: translateX(-50%); }
+  .y4 { left: 539.2px;  transform: translateX(-50%); }
+  .y5 { left: 719.8px;  transform: translateX(-50%); }
+  .y6 { left: 886px;    transform: translateX(-50%); color: #A78BFA; }
+</style>
+</head>
+<body>
+  <div id="card" role="img" aria-label="Двенадцать лет роста масштаба: вёрстка в 2014, магазины, корпоративные CMS, клиент и сервер, фронтенд-лид, сейчас свой продукт.">
+    <svg class="art" width="1012" height="300" viewBox="0 0 1012 300" aria-hidden="true">
+      <defs>
+        <linearGradient id="field" x1="0.04" y1="1" x2="0.96" y2="0.1">
+          <stop offset="0"    stop-color="#4C1D95" stop-opacity=".10"/>
+          <stop offset=".44"  stop-color="#6D28D9" stop-opacity=".22"/>
+          <stop offset=".88"  stop-color="#7C3AED" stop-opacity=".34"/>
+          <stop offset="1"    stop-color="#A78BFA" stop-opacity=".36"/>
+        </linearGradient>
+        <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0"   stop-color="#5B21B6" stop-opacity=".30"/>
+          <stop offset=".55" stop-color="#7C3AED" stop-opacity=".85"/>
+          <stop offset="1"   stop-color="#C4B5FD" stop-opacity="1"/>
+        </linearGradient>
+        <clipPath id="inside">
+          <path d="M56 232L95.8 232C133.6 232 171.5 216 209.4 216C258.8 216 308.3 196 357.8 196C418.3 196 478.7 168 539.2 168C599.4 168 659.6 134 719.8 134C775.2 134 830.6 96 886 96C912 96 934 94.6 956 94L956 246L56 246Z"/>
+        </clipPath>
+      </defs>
+
+      <path d="M56 232L95.8 232C133.6 232 171.5 216 209.4 216C258.8 216 308.3 196 357.8 196C418.3 196 478.7 168 539.2 168C599.4 168 659.6 134 719.8 134C775.2 134 830.6 96 886 96C912 96 934 94.6 956 94L956 246L56 246Z"
+            fill="url(#field)"/>
+
+      <g clip-path="url(#inside)">
+        <line x1="0" y1="213.5" x2="1012" y2="213.5" stroke="#C4B5FD" stroke-opacity=".10"/>
+        <line x1="0" y1="183.5" x2="1012" y2="183.5" stroke="#C4B5FD" stroke-opacity=".10"/>
+        <line x1="0" y1="153.5" x2="1012" y2="153.5" stroke="#C4B5FD" stroke-opacity=".10"/>
+        <line x1="0" y1="123.5" x2="1012" y2="123.5" stroke="#C4B5FD" stroke-opacity=".10"/>
+      </g>
+
+      <path d="M56 232L95.8 232C133.6 232 171.5 216 209.4 216C258.8 216 308.3 196 357.8 196C418.3 196 478.7 168 539.2 168C599.4 168 659.6 134 719.8 134C775.2 134 830.6 96 886 96C912 96 934 94.6 956 94"
+            fill="none" stroke="url(#edge)" stroke-width="2" stroke-linecap="round"/>
+
+      <line x1="56" y1="246.5" x2="956" y2="246.5" stroke="#F3F1F8" stroke-opacity=".13"/>
+      <g stroke="#F3F1F8" stroke-opacity=".25">
+        <line x1="95.8"  y1="246.5" x2="95.8"  y2="241.5"/>
+        <line x1="209.4" y1="246.5" x2="209.4" y2="241.5"/>
+        <line x1="357.8" y1="246.5" x2="357.8" y2="241.5"/>
+        <line x1="539.2" y1="246.5" x2="539.2" y2="241.5"/>
+        <line x1="719.8" y1="246.5" x2="719.8" y2="241.5"/>
+      </g>
+      <line x1="886" y1="246.5" x2="886" y2="241.5" stroke="#A78BFA" stroke-opacity=".55"/>
+
+      <circle cx="95.8"  cy="232" r="3"   fill="#A78BFA" fill-opacity=".42"/>
+      <circle cx="209.4" cy="216" r="3.2" fill="#A78BFA" fill-opacity=".52"/>
+      <circle cx="357.8" cy="196" r="3.4" fill="#A78BFA" fill-opacity=".62"/>
+      <circle cx="539.2" cy="168" r="3.6" fill="#A78BFA" fill-opacity=".72"/>
+      <circle cx="719.8" cy="134" r="4"   fill="#A78BFA" fill-opacity=".84"/>
+      <circle cx="886"   cy="96"  r="6"   fill="#A78BFA"/>
+      <circle cx="886"   cy="96"  r="12"  fill="none" stroke="#A78BFA" stroke-opacity=".38"/>
+    </svg>
+
+    <div class="m m1">Вёрстка</div>
+    <div class="m m2">Магазины</div>
+    <div class="m m3">Enterprise CMS</div>
+    <div class="m m4">Клиент и сервер</div>
+    <div class="m m5">Фронтенд-лид</div>
+    <div class="m m6">Свой продукт</div>
+
+    <div class="y y1">2014</div>
+    <div class="y y2">2015&ndash;16</div>
+    <div class="y y3">2016&ndash;17</div>
+    <div class="y y4">2017&ndash;18</div>
+    <div class="y y5">2018&ndash;</div>
+    <div class="y y6">сейчас</div>
+  </div>
+</body>
+</html>

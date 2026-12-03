@@ -14,10 +14,6 @@
 
 <br>
 
-<img src="assets/career.png" alt="Twelve years by scope: layout, e-commerce, CMS interfaces, product frontend, then lead, architecture and an own product." width="100%">
-
-<br>
-
 #### 01 · ABOUT
 
 I started in 2014 as a layout developer at a studio in Cherepovets. Then e-commerce on 1C-Bitrix, product frontend, and from 2018 enterprise and public sector work at an integrator.
@@ -43,6 +39,8 @@ The product's repository is closed. The product is not.
 <br>
 
 #### 03 · EXPERIENCE
+
+<img src="assets/growth.png" alt="Growth by scope: page layout, e-commerce, enterprise CMS, client and server, frontend lead, own product." width="100%">
 
 **2018 — now · lead frontend, enterprise and public sector**
 
