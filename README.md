@@ -10,15 +10,21 @@ No multiple-choice shortcut. No "good enough".
 
 #### TWELVE YEARS
 
-<img src="assets/timeline.png" alt="Complexity over twelve years: layout at a small studio, PHP shops, React trading interfaces, Vue and Angular dashboards, own product" width="100%" />
+<img src="assets/timeline.png" alt="Growth in scale: layout at a small studio, e-commerce, trading interfaces, heavy dashboards, own product" width="100%" />
 
-It started with layout at a small studio. Then shops on PHP. Then trading platforms and dashboards
-on React, then Vue, then Angular, then Vue again. Different frameworks, one problem every time:
-a lot of data on one screen, and it has to stay fast and readable.
+It started with layout at a small studio: one page at a time. Then shops, then interfaces for trading
+platforms, then dashboards where a lot of data had to stay both fast and readable. Each next product
+was bigger than the last.
 
-Each next product was bigger than the last. Now the product is mine.
+The frameworks changed along the way — Vue, React, Angular — and then stopped being a question:
+I work in any of them. What grew with the product was everything around the screen: NestJS, Postgres,
+my own infrastructure for deploys.
 
-`JavaScript · TypeScript · Node · Vue · Angular · React · PHP`
+Now the product is mine.
+
+**Frontend** — Vue, React, Angular. Any of the three, not the one that happened to be current.
+**Backend** — Node, NestJS, PostgreSQL.
+**Infrastructure** — builds, deploys and uptime on my own layer.
 
 #### HOW IT GETS BUILT
 

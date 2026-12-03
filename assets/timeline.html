@@ -18,21 +18,21 @@
   }
   svg { display: block; }
   .lbl {
-    font-size: 10.5px;
+    font-size: 11px;
     letter-spacing: .16em;
     text-transform: uppercase;
-    fill: #7E7891;
+    fill: #8B85A0;
     font-weight: 500;
   }
   .lbl2 {
     font-size: 10.5px;
-    letter-spacing: .16em;
+    letter-spacing: .1em;
     text-transform: uppercase;
     fill: #5E5970;
     font-weight: 500;
   }
   .last .lbl { fill: #C4B5FD; font-weight: 600; }
-  .last .lbl2 { fill: #8B7FC0; font-weight: 500; }
+  .last .lbl2 { fill: #8B7FC0; }
   .caption {
     position: absolute;
     left: 72px;
@@ -46,12 +46,12 @@
 </head>
 <body>
   <div id="card">
-    <div class="caption">twelve years · complexity over time</div>
+    <div class="caption">twelve years · scale, not stack</div>
 
     <svg width="1280" height="260" viewBox="0 0 1280 260">
       <defs>
         <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0%"   stop-color="#6D28D9" stop-opacity=".25"/>
+          <stop offset="0%"   stop-color="#6D28D9" stop-opacity=".22"/>
           <stop offset="70%"  stop-color="#7C3AED" stop-opacity=".75"/>
           <stop offset="100%" stop-color="#A78BFA" stop-opacity="1"/>
         </linearGradient>
@@ -61,43 +61,38 @@
         </linearGradient>
       </defs>
 
-      <path d="M72,206 H261.3 V178 H450.6 V148 H640 V114 H829.3 V86 H1018.6 V54 H1208 V236 H72 Z"
+      <path d="M72,210 H299.2 V180 H526.4 V148 H753.6 V112 H980.8 V70 H1208 V238 H72 Z"
             fill="url(#area)"/>
-      <path d="M72,206 H261.3 V178 H450.6 V148 H640 V114 H829.3 V86 H1018.6 V54 H1208"
+      <path d="M72,210 H299.2 V180 H526.4 V148 H753.6 V112 H980.8 V70 H1208"
             fill="none" stroke="url(#stroke)" stroke-width="2.5" stroke-linecap="round"/>
 
-      <circle cx="72"     cy="206" r="4" fill="#3A3350"/>
-      <circle cx="261.3"  cy="178" r="4" fill="#3F3759"/>
-      <circle cx="450.6"  cy="148" r="4" fill="#4A3F68"/>
-      <circle cx="640"    cy="114" r="4" fill="#5A4A80"/>
-      <circle cx="829.3"  cy="86"  r="4" fill="#6D55A0"/>
-      <circle cx="1018.6" cy="54"  r="5" fill="#A78BFA"/>
-      <circle cx="1208"   cy="54"  r="9" fill="#7C3AED"/>
-      <circle cx="1208"   cy="54"  r="9" fill="none" stroke="#A78BFA" stroke-opacity=".45" stroke-width="2"/>
+      <circle cx="72"     cy="210" r="4" fill="#3A3350"/>
+      <circle cx="299.2"  cy="180" r="4" fill="#443C60"/>
+      <circle cx="526.4"  cy="148" r="4" fill="#544676"/>
+      <circle cx="753.6"  cy="112" r="4" fill="#6B5699"/>
+      <circle cx="980.8"  cy="70"  r="5" fill="#A78BFA"/>
+      <circle cx="1208"   cy="70"  r="9" fill="#7C3AED"/>
+      <circle cx="1208"   cy="70"  r="9" fill="none" stroke="#A78BFA" stroke-opacity=".45" stroke-width="2"/>
 
       <g>
-        <text class="lbl"  x="166" y="182" text-anchor="middle">layout</text>
-        <text class="lbl2" x="166" y="198" text-anchor="middle">small studio</text>
+        <text class="lbl"  x="185" y="184" text-anchor="middle">layout</text>
+        <text class="lbl2" x="185" y="200" text-anchor="middle">one page at a time</text>
       </g>
       <g>
-        <text class="lbl"  x="356" y="154" text-anchor="middle">e-commerce</text>
-        <text class="lbl2" x="356" y="170" text-anchor="middle">PHP</text>
+        <text class="lbl"  x="412" y="154" text-anchor="middle">e-commerce</text>
+        <text class="lbl2" x="412" y="170" text-anchor="middle">first whole products</text>
       </g>
       <g>
-        <text class="lbl"  x="545" y="124" text-anchor="middle">trading ui</text>
-        <text class="lbl2" x="545" y="140" text-anchor="middle">React</text>
+        <text class="lbl"  x="640" y="122" text-anchor="middle">trading interfaces</text>
+        <text class="lbl2" x="640" y="138" text-anchor="middle">live money on screen</text>
       </g>
       <g>
-        <text class="lbl"  x="735" y="90"  text-anchor="middle">dashboards</text>
-        <text class="lbl2" x="735" y="106" text-anchor="middle">Vue</text>
-      </g>
-      <g>
-        <text class="lbl"  x="924" y="62"  text-anchor="middle">dashboards</text>
-        <text class="lbl2" x="924" y="78"  text-anchor="middle">Angular</text>
+        <text class="lbl"  x="867" y="86"  text-anchor="middle">dashboards</text>
+        <text class="lbl2" x="867" y="102" text-anchor="middle">a lot of data, no lag</text>
       </g>
       <g class="last">
-        <text class="lbl"  x="1113" y="30" text-anchor="middle">own product</text>
-        <text class="lbl2" x="1113" y="46" text-anchor="middle">Vue</text>
+        <text class="lbl"  x="1094" y="44" text-anchor="middle">own product</text>
+        <text class="lbl2" x="1094" y="60" text-anchor="middle">database to deploy</text>
       </g>
     </svg>
   </div>
