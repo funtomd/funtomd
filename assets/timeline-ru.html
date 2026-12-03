@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  /* ---------------------------------------------------------------
+     RU twin of timeline.html. Same stair, same geometry, translated
+     treads and caption. Russian labels run longer than English ones,
+     so the tracking is a touch tighter; the tread width is unchanged.
+     Native 1012x232, rendered by render-assets.ps1 (Chrome, DSF 2).
+     Labels are HTML over the SVG for the same reason as the English
+     card: their colour must live in a rule, and both tiers must clear
+     4.5:1 against the violet corner of the plate.
+     --------------------------------------------------------------- */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #0B0B0F; }
+  #card {
+    position: relative;
+    width: 1012px;
+    height: 232px;
+    overflow: hidden;
+    font-size: 14px;
+    background:
+      linear-gradient(315deg, rgba(124,58,237,.20) 0%, rgba(124,58,237,.06) 28%, rgba(124,58,237,0) 60%),
+      linear-gradient(160deg, #0B0B0F 0%, #0E0B16 60%, #100A1E 100%);
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  svg { display: block; position: absolute; inset: 0; }
+  .caption {
+    position: absolute;
+    left: 56px;
+    top: 26px;
+    font-size: 14px;
+    color: #9C96AE;
+  }
+  .step {
+    position: absolute;
+    transform: translateX(-50%);
+    text-align: center;
+    line-height: 18px;
+  }
+  .lbl {
+    font-size: 14px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #ADA7C0;
+  }
+  .lbl2 {
+    font-size: 11px;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #8C85A2;
+  }
+  .last .lbl { color: #C4B5FD; font-weight: 600; }
+  .last .lbl2 { color: #9A8FC4; }
+
+  .s1 { left: 146px; top: 156px; }
+  .s2 { left: 326px; top: 132px; }
+  .s3 { left: 506px; top: 108px; }
+  .s4 { left: 686px; top:  84px; }
+  .s5 { left: 866px; top:  60px; }
+</style>
+</head>
+<body>
+  <div id="card">
+    <div class="caption">масштаб, а не стек</div>
+
+    <svg width="1012" height="232" viewBox="0 0 1012 232" aria-hidden="true">
+      <defs>
+        <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%"   stop-color="#6D28D9" stop-opacity=".22"/>
+          <stop offset="70%"  stop-color="#7C3AED" stop-opacity=".75"/>
+          <stop offset="100%" stop-color="#A78BFA" stop-opacity="1"/>
+        </linearGradient>
+        <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%"   stop-color="#7C3AED" stop-opacity=".18"/>
+          <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+
+      <path d="M56,196 H236 V172 H416 V148 H596 V124 H776 V100 H956 V228 H56 Z"
+            fill="url(#area)"/>
+      <path d="M56,196 H236 V172 H416 V148 H596 V124 H776 V100 H956"
+            fill="none" stroke="url(#stroke)" stroke-width="2" stroke-linecap="round"/>
+
+      <circle cx="56"  cy="196" r="3.5" fill="#3A3350"/>
+      <circle cx="236" cy="172" r="3.5" fill="#443C60"/>
+      <circle cx="416" cy="148" r="3.5" fill="#544676"/>
+      <circle cx="596" cy="124" r="3.5" fill="#6B5699"/>
+      <circle cx="776" cy="100" r="3.5" fill="#6B5699"/>
+      <circle cx="956" cy="100" r="7.5" fill="#7C3AED"/>
+      <circle cx="956" cy="100" r="7.5" fill="none" stroke="#A78BFA" stroke-opacity=".45" stroke-width="1.8"/>
+    </svg>
+
+    <div class="step s1">
+      <div class="lbl">вёрстка</div>
+      <div class="lbl2">страница за страницей</div>
+    </div>
+    <div class="step s2">
+      <div class="lbl">магазины</div>
+      <div class="lbl2">первые целые продукты</div>
+    </div>
+    <div class="step s3">
+      <div class="lbl">трейдинг</div>
+      <div class="lbl2">живые деньги на экране</div>
+    </div>
+    <div class="step s4">
+      <div class="lbl">дашборды</div>
+      <div class="lbl2">много данных, без лагов</div>
+    </div>
+    <div class="step s5 last">
+      <div class="lbl">свой продукт</div>
+      <div class="lbl2">каждый слой — мой</div>
+    </div>
+  </div>
+</body>
+</html>

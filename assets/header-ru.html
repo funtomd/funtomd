@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+  /* ---------------------------------------------------------------
+     RU twin of header.html. Same plate, same geometry, same tokens;
+     the statement is translated rather than repeated in English.
+     Native 1012x252, rendered by render-assets.ps1 (Chrome, DSF 2).
+     Cyrillic is safe here: the glyphs are drawn by the local browser,
+     not by a badge service. Only the remote services are Latin-only.
+
+     Two blocks instead of one wrapping line, for the same reason as
+     the English card: no multi-line text, no tight leading. Russian
+     runs ~8% longer, so the line box is set 2px smaller.
+     --------------------------------------------------------------- */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #0B0B0F; }
+  #card {
+    position: relative;
+    width: 1012px;
+    height: 252px;
+    overflow: hidden;
+    background:
+      linear-gradient(315deg, rgba(124,58,237,.23) 0%, rgba(124,58,237,.07) 26%, rgba(124,58,237,0) 58%),
+      linear-gradient(160deg, #0B0B0F 0%, #0E0B16 58%, #100A1E 100%);
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  #card::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 1px;
+    background: rgba(255,255,255,.08);
+  }
+  .kanji {
+    position: absolute;
+    right: 46px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: "Yu Mincho", "YuMincho", "MS Mincho", "MS PMincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+    font-size: 196px;
+    line-height: .82;
+    color: rgba(167,139,250,.12);
+    user-select: none;
+  }
+  .inner {
+    position: absolute;
+    left: 56px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 660px;
+  }
+  .rule {
+    width: 40px;
+    height: 2px;
+    background: #7C3AED;
+    margin-bottom: 20px;
+  }
+  .name {
+    font-size: 46px;
+    line-height: 1.2;
+    font-weight: 600;
+    letter-spacing: -.022em;
+    color: #F3F1F8;
+  }
+  .name + .name { margin-top: 4px; }
+</style>
+</head>
+<body>
+  <div id="card">
+    <div class="kanji" lang="ja">全</div>
+    <div class="inner">
+      <div class="rule"></div>
+      <div class="name">Двенадцать лет интерфейсов.</div>
+      <div class="name">Теперь пишут агенты. Решаю я.</div>
+    </div>
+  </div>
+</body>
+</html>

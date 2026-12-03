@@ -3,52 +3,83 @@
 <head>
 <meta charset="utf-8">
 <style>
+  /* ---------------------------------------------------------------
+     Ascending stair: scale of the work, not the list of tools.
+     Native 1012x232 = GitHub's README body width, so the labels land
+     at their authored size instead of being scaled to ~90% inside
+     the page. Last tread is loudest on purpose: it is the current one.
+
+     The stair itself is SVG (paths, dots, gradients); the labels are
+     HTML positioned over it, so their colour lives in a real rule
+     instead of an SVG default the browser never applies to text.
+
+     Geometry: 6 points, 5 treads, 24px per rise, 180px per tread.
+     Tread k runs from point k to k+1; its label is centred on the
+     tread, first line ~26px above the line, second ~6px above.
+
+     Type ladder: 14 / 11 (ratio 1.27) — 11px is the legibility floor,
+     so the second tier is quieter by tracking and colour weight, not
+     by size alone. Both tiers clear 4.5:1 on the brightest part of
+     the plate (the violet corner), which is what makes the graphic
+     readable once the page scales it down.
+     --------------------------------------------------------------- */
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { background: #0B0B0F; }
   #card {
     position: relative;
-    width: 1280px;
-    height: 260px;
+    width: 1012px;
+    height: 232px;
     overflow: hidden;
+    font-size: 14px;
     background:
-      radial-gradient(800px 340px at 95% 120%, rgba(124,58,237,.20), transparent 66%),
+      linear-gradient(315deg, rgba(124,58,237,.20) 0%, rgba(124,58,237,.06) 28%, rgba(124,58,237,0) 60%),
       linear-gradient(160deg, #0B0B0F 0%, #0E0B16 60%, #100A1E 100%);
-    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
-  svg { display: block; }
-  .lbl {
-    font-size: 11px;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    fill: #8B85A0;
-    font-weight: 500;
-  }
-  .lbl2 {
-    font-size: 10.5px;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-    fill: #5E5970;
-    font-weight: 500;
-  }
-  .last .lbl { fill: #C4B5FD; font-weight: 600; }
-  .last .lbl2 { fill: #8B7FC0; }
+  svg { display: block; position: absolute; inset: 0; }
   .caption {
     position: absolute;
-    left: 72px;
+    left: 56px;
     top: 26px;
-    font-size: 11px;
-    letter-spacing: .26em;
-    text-transform: uppercase;
-    color: #8C86A3;
+    font-size: 14px;
+    color: #9C96AE;
   }
+  .step {
+    position: absolute;
+    transform: translateX(-50%);
+    text-align: center;
+    line-height: 18px;
+  }
+  .lbl {
+    font-size: 14px;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #ADA7C0;
+  }
+  .lbl2 {
+    font-size: 11px;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #8C85A2;
+  }
+  .last .lbl { color: #C4B5FD; font-weight: 600; }
+  .last .lbl2 { color: #9A8FC4; }
+
+  .s1 { left: 146px; top: 156px; }
+  .s2 { left: 326px; top: 132px; }
+  .s3 { left: 506px; top: 108px; }
+  .s4 { left: 686px; top:  84px; }
+  .s5 { left: 866px; top:  60px; }
 </style>
 </head>
 <body>
   <div id="card">
-    <div class="caption">twelve years · scale, not stack</div>
+    <div class="caption">scale, not stack</div>
 
-    <svg width="1280" height="260" viewBox="0 0 1280 260">
+    <svg width="1012" height="232" viewBox="0 0 1012 232" aria-hidden="true">
       <defs>
         <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0">
           <stop offset="0%"   stop-color="#6D28D9" stop-opacity=".22"/>
@@ -61,40 +92,40 @@
         </linearGradient>
       </defs>
 
-      <path d="M72,210 H299.2 V180 H526.4 V148 H753.6 V112 H980.8 V70 H1208 V238 H72 Z"
+      <path d="M56,196 H236 V172 H416 V148 H596 V124 H776 V100 H956 V228 H56 Z"
             fill="url(#area)"/>
-      <path d="M72,210 H299.2 V180 H526.4 V148 H753.6 V112 H980.8 V70 H1208"
-            fill="none" stroke="url(#stroke)" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M56,196 H236 V172 H416 V148 H596 V124 H776 V100 H956"
+            fill="none" stroke="url(#stroke)" stroke-width="2" stroke-linecap="round"/>
 
-      <circle cx="72"     cy="210" r="4" fill="#3A3350"/>
-      <circle cx="299.2"  cy="180" r="4" fill="#443C60"/>
-      <circle cx="526.4"  cy="148" r="4" fill="#544676"/>
-      <circle cx="753.6"  cy="112" r="4" fill="#6B5699"/>
-      <circle cx="980.8"  cy="70"  r="5" fill="#A78BFA"/>
-      <circle cx="1208"   cy="70"  r="9" fill="#7C3AED"/>
-      <circle cx="1208"   cy="70"  r="9" fill="none" stroke="#A78BFA" stroke-opacity=".45" stroke-width="2"/>
-
-      <g>
-        <text class="lbl"  x="185" y="184" text-anchor="middle">layout</text>
-        <text class="lbl2" x="185" y="200" text-anchor="middle">one page at a time</text>
-      </g>
-      <g>
-        <text class="lbl"  x="412" y="154" text-anchor="middle">e-commerce</text>
-        <text class="lbl2" x="412" y="170" text-anchor="middle">first whole products</text>
-      </g>
-      <g>
-        <text class="lbl"  x="640" y="122" text-anchor="middle">trading interfaces</text>
-        <text class="lbl2" x="640" y="138" text-anchor="middle">live money on screen</text>
-      </g>
-      <g>
-        <text class="lbl"  x="867" y="86"  text-anchor="middle">dashboards</text>
-        <text class="lbl2" x="867" y="102" text-anchor="middle">a lot of data, no lag</text>
-      </g>
-      <g class="last">
-        <text class="lbl"  x="1094" y="44" text-anchor="middle">own product</text>
-        <text class="lbl2" x="1094" y="60" text-anchor="middle">database to deploy</text>
-      </g>
+      <circle cx="56"  cy="196" r="3.5" fill="#3A3350"/>
+      <circle cx="236" cy="172" r="3.5" fill="#443C60"/>
+      <circle cx="416" cy="148" r="3.5" fill="#544676"/>
+      <circle cx="596" cy="124" r="3.5" fill="#6B5699"/>
+      <circle cx="776" cy="100" r="3.5" fill="#6B5699"/>
+      <circle cx="956" cy="100" r="7.5" fill="#7C3AED"/>
+      <circle cx="956" cy="100" r="7.5" fill="none" stroke="#A78BFA" stroke-opacity=".45" stroke-width="1.8"/>
     </svg>
+
+    <div class="step s1">
+      <div class="lbl">layout</div>
+      <div class="lbl2">one page at a time</div>
+    </div>
+    <div class="step s2">
+      <div class="lbl">e-commerce</div>
+      <div class="lbl2">first whole products</div>
+    </div>
+    <div class="step s3">
+      <div class="lbl">trading interfaces</div>
+      <div class="lbl2">live money on screen</div>
+    </div>
+    <div class="step s4">
+      <div class="lbl">dashboards</div>
+      <div class="lbl2">a lot of data, no lag</div>
+    </div>
+    <div class="step s5 last">
+      <div class="lbl">own product</div>
+      <div class="lbl2">every layer, mine</div>
+    </div>
   </div>
 </body>
 </html>
