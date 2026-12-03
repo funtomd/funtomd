@@ -4,7 +4,7 @@
 
 <h3 align="center">I failed at learning Japanese.<br>Building a trainer worked out better.</h3>
 
-<p align="center"><a href="https://kanji-flow.online"><img src="https://kanji-flow.online/new-logo.svg" alt="Kanji Flow" height="34"></a></p>
+<p align="center"><a href="https://kanji-flow.online"><img src="https://kanji-flow.online/favicon.svg" alt="Kanji Flow" width="56"></a></p>
 
 [**Kanji Flow**](https://kanji-flow.online) is a trainer for Japanese you cannot get through by guessing: you draw the kanji by hand and the stroke order is checked; you say the word and it names the syllable you broke.
 
@@ -24,10 +24,10 @@ The product's repository is closed. The product is not.
 
 #### 02 · BUILDING WITH AGENTS
 
-| | Project | What it is |
-|:--:|---|---|
-| <img src="https://raw.githubusercontent.com/ciel69/stoatrade/main/docs/brand/stoa/concept-2b-favicon.svg" width="46" alt="Stoa"> | **[Stoa](https://github.com/ciel69/stoatrade)**<br><sub>MIT · experimental</sub> | Agentic trading on Bybit perpetuals. LLM roles (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) see market data and a fixed set of exchange tools, and act only by calling them: no keys, no file access. |
-| <img src="https://raw.githubusercontent.com/ciel69/harness-dashboard/master/web/public/favicon.svg" width="46" alt="Harness dashboard"> | **[harness-dashboard](https://github.com/ciel69/harness-dashboard)**<br><sub>read-only</sub> | The panel over my agent harness: what is running, what it costs in rubles, where a rule was broken. It never acts on the run. |
+| Project | What it is |
+|---|---|
+| <img src="https://raw.githubusercontent.com/ciel69/stoatrade/main/docs/brand/stoa/concept-2b-favicon.svg" width="48" alt="Stoa"> **[Stoa](https://github.com/ciel69/stoatrade)**<br><sub>MIT · experimental</sub> | Agentic trading on Bybit perpetuals. LLM roles (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) see market data and a fixed set of exchange tools, and act only by calling them: no keys, no file access. |
+| <img src="https://raw.githubusercontent.com/ciel69/harness-dashboard/master/web/public/favicon.svg" width="48" alt="Harness dashboard"> **[harness-dashboard](https://github.com/ciel69/harness-dashboard)**<br><sub>read-only</sub> | The panel over my agent harness: what is running, what it costs in rubles, where a rule was broken. It never acts on the run. |
 
 The safety is the point: a deterministic executor holds the trading key, checks every plan against hard limits (guard, Gate, KILL) and can stop it outright. Stoa's README says the rest plainly: no rule-based edge survived costs, and profitability is not proven.
 
@@ -50,7 +50,7 @@ Now the product is mine.
 #### 04 · THE STACK
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,php,vue,react,angular,nodejs,nestjs,postgres" alt="HTML, CSS, PHP, Vue, React, Angular, Node.js, NestJS, PostgreSQL" height="64">
+  <img src="https://skillicons.dev/icons?i=html,css,php,vue,react,angular,nodejs,nestjs,postgres&theme=dark&perline=5" width="360" alt="HTML, CSS, PHP, Vue, React, Angular, Node.js, NestJS, PostgreSQL">
   <br>
   <sub>markup, shops on PHP, the three frontends, the server and its database</sub>
 </p>

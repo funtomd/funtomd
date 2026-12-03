@@ -4,7 +4,7 @@
 
 <h3 align="center">Выучить японский я не смог.<br>Научить — получилось.</h3>
 
-<p align="center"><a href="https://kanji-flow.online"><img src="https://kanji-flow.online/new-logo.svg" alt="Kanji Flow" height="34"></a></p>
+<p align="center"><a href="https://kanji-flow.online"><img src="https://kanji-flow.online/favicon.svg" alt="Kanji Flow" width="56"></a></p>
 
 [**Kanji Flow**](https://kanji-flow.online) — тренажёр по японскому, который нельзя пройти угадыванием: иероглиф рисуется рукой и порядок черт проверяется; слово произносится вслух, и система называет слог, на котором ты сбился.
 
@@ -24,10 +24,10 @@
 
 #### 02 · РАБОТА С АГЕНТАМИ
 
-| | Проект | Что это |
-|:--:|---|---|
-| <img src="https://raw.githubusercontent.com/ciel69/stoatrade/main/docs/brand/stoa/concept-2b-favicon.svg" width="46" alt="Stoa"> | **[Stoa](https://github.com/ciel69/stoatrade)**<br><sub>MIT · эксперимент</sub> | Агентная торговля на USDT-перпетуалах Bybit. У LLM-ролей (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) есть рыночные данные и фиксированный набор биржевых инструментов, и действуют они только вызовами: ни ключей, ни доступа к файлам. |
-| <img src="https://raw.githubusercontent.com/ciel69/harness-dashboard/master/web/public/favicon.svg" width="46" alt="Harness dashboard"> | **[harness-dashboard](https://github.com/ciel69/harness-dashboard)**<br><sub>только чтение</sub> | Панель над моим harness из агентов: что запущено, сколько это стоит в рублях, где нарушено правило. В прогон она не вмешивается. |
+| Проект | Что это |
+|---|---|
+| <img src="https://raw.githubusercontent.com/ciel69/stoatrade/main/docs/brand/stoa/concept-2b-favicon.svg" width="48" alt="Stoa"> **[Stoa](https://github.com/ciel69/stoatrade)**<br><sub>MIT · эксперимент</sub> | Агентная торговля на USDT-перпетуалах Bybit. У LLM-ролей (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) есть рыночные данные и фиксированный набор биржевых инструментов, и действуют они только вызовами: ни ключей, ни доступа к файлам. |
+| <img src="https://raw.githubusercontent.com/ciel69/harness-dashboard/master/web/public/favicon.svg" width="48" alt="Harness dashboard"> **[harness-dashboard](https://github.com/ciel69/harness-dashboard)**<br><sub>только чтение</sub> | Панель над моим harness из агентов: что запущено, сколько это стоит в рублях, где нарушено правило. В прогон она не вмешивается. |
 
 Смысл здесь в предохранителях: торговый ключ держит детерминированный исполнитель, каждый план он сверяет с жёсткими лимитами (guard, Gate, KILL) и может остановить сразу. Остальное README Stoa говорит прямо: rule-based edge, который выживает после издержек, не нашёлся, прибыльность не доказана.
 
@@ -50,7 +50,7 @@
 #### 04 · СТЕК
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,php,vue,react,angular,nodejs,nestjs,postgres" alt="HTML, CSS, PHP, Vue, React, Angular, Node.js, NestJS, PostgreSQL" height="64">
+  <img src="https://skillicons.dev/icons?i=html,css,php,vue,react,angular,nodejs,nestjs,postgres&theme=dark&perline=5" width="360" alt="HTML, CSS, PHP, Vue, React, Angular, Node.js, NestJS, PostgreSQL">
   <br>
   <sub>вёрстка, магазины на PHP, три фронтенда, сервер и его база</sub>
 </p>
