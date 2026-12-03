@@ -3,17 +3,9 @@
 <head>
 <meta charset="utf-8">
 <style>
-  /* ---------------------------------------------------------------
-     RU twin of header.html. Same plate, same geometry, same tokens;
-     the statement is translated rather than repeated in English.
-     Native 1012x252, rendered by render-assets.ps1 (Chrome, DSF 2).
-     Cyrillic is safe here: the glyphs are drawn by the local browser,
-     not by a badge service. Only the remote services are Latin-only.
-
-     Two blocks instead of one wrapping line, for the same reason as
-     the English card: no multi-line text, no tight leading. Russian
-     runs ~8% longer, so the line box is set 2px smaller.
-     --------------------------------------------------------------- */
+  /* Плашка профиля, 1012x252 = колонка README на GitHub, рендер 1:1.
+     Без личности: аватар, имя и ник уже стоят выше.
+     Одна мысль: что изменилось за двенадцать лет. */
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { background: #0B0B0F; }
   #card {
@@ -22,7 +14,7 @@
     height: 252px;
     overflow: hidden;
     background:
-      linear-gradient(315deg, rgba(124,58,237,.23) 0%, rgba(124,58,237,.07) 26%, rgba(124,58,237,0) 58%),
+      linear-gradient(315deg, rgba(124,58,237,.20) 0%, rgba(124,58,237,.06) 26%, rgba(124,58,237,0) 58%),
       linear-gradient(160deg, #0B0B0F 0%, #0E0B16 58%, #100A1E 100%);
     font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
@@ -36,13 +28,13 @@
   }
   .kanji {
     position: absolute;
-    right: 46px;
+    right: 52px;
     top: 50%;
     transform: translateY(-50%);
     font-family: "Yu Mincho", "YuMincho", "MS Mincho", "MS PMincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
-    font-size: 196px;
+    font-size: 168px;
     line-height: .82;
-    color: rgba(167,139,250,.12);
+    color: rgba(167,139,250,.11);
     user-select: none;
   }
   .inner {
@@ -50,31 +42,37 @@
     left: 56px;
     top: 50%;
     transform: translateY(-50%);
-    width: 660px;
+    width: 620px;
   }
   .rule {
     width: 40px;
     height: 2px;
     background: #7C3AED;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
   }
-  .name {
-    font-size: 46px;
-    line-height: 1.2;
+  .lead {
+    font-size: 32px;
+    line-height: 1.26;
     font-weight: 600;
-    letter-spacing: -.022em;
+    letter-spacing: -.015em;
     color: #F3F1F8;
   }
-  .name + .name { margin-top: 4px; }
+  .next {
+    margin-top: 12px;
+    font-size: 19px;
+    line-height: 1.5;
+    font-weight: 400;
+    color: #B4AEC6;
+  }
 </style>
 </head>
 <body>
   <div id="card">
-    <div class="kanji" lang="ja">全</div>
+    <div class="kanji" lang="ja">字</div>
     <div class="inner">
       <div class="rule"></div>
-      <div class="name">Двенадцать лет интерфейсов.</div>
-      <div class="name">Теперь пишут агенты. Решаю я.</div>
+      <div class="lead">Двенадцать лет фронтенда.</div>
+      <div class="next">Теперь и бэкенд, и деплой, и агенты — мои.</div>
     </div>
   </div>
 </body>

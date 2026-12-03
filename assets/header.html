@@ -3,29 +3,10 @@
 <head>
 <meta charset="utf-8">
 <style>
-  /* ---------------------------------------------------------------
-     Profile header plate. Native 1012x252 = the width GitHub gives
-     the README body, so the type renders at 1:1 instead of shrinking.
-     Rendered by render-assets.ps1 (Chrome, device-scale-factor 2).
-
-     Carries NO identity: GitHub already prints avatar, display name
-     and handle directly above it. ONE idea only — twelve years of
-     other people's interfaces, and who writes the code now — because
-     the hero sentence under it in the README is a different idea.
-
-     The statement is two blocks, not one wrapping line: a poster sets
-     its own leading, every line stays a single line at every width,
-     and no multi-line text carries a line-height tighter than the
-     legibility floor.
-
-     Type is the machine's UI face rather than a webfont: the card sits
-     on top of GitHub's own system-font body, and a display face here
-     would read as a different product than the text below.
-
-     Ranking: statement > accent bar > watermark (decorative).
-     Tokens: ink #0B0B0F/#0E0B16/#100A1E, violet #7C3AED,
-     lilac #A78BFA, paper #F3F1F8.
-     --------------------------------------------------------------- */
+  /* Profile header plate, 1012x252 = the README column GitHub renders at 1:1.
+     No identity: avatar, name and handle already sit above it.
+     One idea: what changed after twelve years. Type stays modest and the
+     second line is smaller, so the plate reads as a statement, not a banner. */
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { background: #0B0B0F; }
   #card {
@@ -33,16 +14,12 @@
     width: 1012px;
     height: 252px;
     overflow: hidden;
-    /* one directional wash from the bottom-right corner, not a floating
-       spotlight: light has a direction, and the ink plane keeps it */
     background:
-      linear-gradient(315deg, rgba(124,58,237,.23) 0%, rgba(124,58,237,.07) 26%, rgba(124,58,237,0) 58%),
+      linear-gradient(315deg, rgba(124,58,237,.20) 0%, rgba(124,58,237,.06) 26%, rgba(124,58,237,0) 58%),
       linear-gradient(160deg, #0B0B0F 0%, #0E0B16 58%, #100A1E 100%);
     font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     -webkit-font-smoothing: antialiased;
   }
-  /* hairline bottom edge, drawn as its own layer so the card needs no
-     border box: it marks where the plate ends against the page */
   #card::after {
     content: "";
     position: absolute;
@@ -52,13 +29,13 @@
   }
   .kanji {
     position: absolute;
-    right: 46px;
+    right: 52px;
     top: 50%;
     transform: translateY(-50%);
     font-family: "Yu Mincho", "YuMincho", "MS Mincho", "MS PMincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
-    font-size: 196px;
+    font-size: 168px;
     line-height: .82;
-    color: rgba(167,139,250,.12);
+    color: rgba(167,139,250,.11);
     user-select: none;
   }
   .inner {
@@ -66,31 +43,38 @@
     left: 56px;
     top: 50%;
     transform: translateY(-50%);
-    width: 660px;
+    width: 640px;
   }
   .rule {
     width: 40px;
     height: 2px;
     background: #7C3AED;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
   }
-  .name {
-    font-size: 48px;
-    line-height: 1.2;
+  .lead {
+    font-size: 34px;
+    line-height: 1.24;
     font-weight: 600;
-    letter-spacing: -.024em;
+    letter-spacing: -.02em;
     color: #F3F1F8;
   }
-  .name + .name { margin-top: 4px; }
+  .next {
+    margin-top: 12px;
+    font-size: 20px;
+    line-height: 1.45;
+    font-weight: 400;
+    color: #B4AEC6;
+    max-width: 34em;
+  }
 </style>
 </head>
 <body>
   <div id="card">
-    <div class="kanji" lang="ja">全</div>
+    <div class="kanji" lang="ja">字</div>
     <div class="inner">
       <div class="rule"></div>
-      <div class="name">Twelve years of interfaces.</div>
-      <div class="name">Now agents write. I decide.</div>
+      <div class="lead">Twelve years of frontend.</div>
+      <div class="next">Now the backend, the deploy and the agents are mine too.</div>
     </div>
   </div>
 </body>

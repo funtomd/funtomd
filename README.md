@@ -1,22 +1,20 @@
 <p align="right"><sub><b>EN</b> · <a href="README.ru.md">RU</a></sub></p>
 
-<img src="assets/header.png" alt="Twelve years of interfaces. Now agents write. I decide." width="100%">
+<img src="assets/header.png" alt="Twelve years of frontend. Now the backend, the deploy and the agents are mine too." width="100%">
 
 <h3 align="center">I failed at learning Japanese.<br>Building a trainer worked out better.</h3>
 
-[**Kanji Flow**](https://kanji-flow.online) is a Japanese trainer you cannot guess your way through. You draw the character by hand and the stroke order is really checked, not approximated from a shape that happens to look close. You say the word out loud and it hears *which syllable you broke*.
-
-No multiple-choice shortcut. No "good enough".
+[**Kanji Flow**](https://kanji-flow.online) is a trainer for Japanese that you cannot get through by guessing. You draw the kanji with your hand and the stroke order is genuinely checked. You say the word out loud and it names the syllable you broke.
 
 <br>
 
 #### 01 · THE PRODUCT
 
-**Stroke order:** you draw the kanji on a canvas with your hand, and what gets checked is the order of the strokes, not the outline.
+**Stroke order.** The kanji goes on a canvas, and what gets checked is the order of the strokes, not whether the outline looks close.
 
-**Voice:** kana come with audio; when you speak, the check runs at mora level, so a broken syllable is a broken syllable.
+**Voice.** Kana come with audio. Speech is checked at mora level, so a wrong syllable is named instead of smoothed over.
 
-**Access:** the browser and nothing else, no install. A free tier, and a paid one above it.
+**Access.** The browser and nothing else: no install, a free tier, and a paid one above it.
 
 The product's repository is closed. The product is not.
 
@@ -24,27 +22,23 @@ The product's repository is closed. The product is not.
 
 #### 02 · BUILDING WITH AGENTS
 
-I set the plan. Agents write the routine code. I review what comes back and make the call — the judgment is the part I am not handing over. What I build with them has hard boundaries: the model proposes, and the only thing that acts is code I control.
+I set the plan. Agents write the routine code. I read what comes back and decide what ships.
 
-The clearest example is open: **[Stoa](https://github.com/ciel69/stoatrade)** (MIT) — agentic trading, still an experiment. Its LLM agents take fixed roles — `entry_scout`, `position_manager`, `reviewer`, `day_auditor`, `morning_analyst`, `news_reader`. They see market data, metrics and a fixed set of exchange tools, and they act only by calling those tools: no keys, no file access.
+The clearest example is open: [**Stoa**](https://github.com/ciel69/stoatrade) (MIT), agentic trading, still an experiment. Its LLM agents have fixed roles: `entry_scout`, `position_manager`, `reviewer`, `day_auditor`, `morning_analyst`, `news_reader`. They see market data, metrics and a fixed set of exchange tools, and they act only by calling those tools. No keys, no file access. A deterministic executor holds the trading key: it checks every plan against hard limits (guard, Gate, KILL) and can stop it outright. Every trading day ends with a written review, and a case memory carries the lessons into the next one. Bybit USDT perpetuals, paper by default.
 
-The part worth showing is the restraint. A deterministic executor is the only holder of the trading key; it checks every plan against hard limits — guard, Gate, KILL — and can stop it outright. Each trading day ends with a written review, and a case memory accumulates the lessons. Bybit USDT perpetual futures, paper by default; any provider, from DeepSeek and Anthropic natively to OpenAI-compatible APIs and local models.
+Stoa's README is as plain about the limits: the research found no rule-based edge that survives costs, and profitability is not proven.
 
-Stoa's README is as plain about the limits: the research found no rule-based edge that survives costs, profitability is not proven, and live trading stays an explicit, gated owner decision. That is the part worth reading — how much an agent can be allowed to do when every move is a bounded tool call and one switch can end it.
-
-The other half of the evidence is the harness itself: **[harness-dashboard](https://github.com/ciel69/harness-dashboard)**, the panel it reports to. What is running, what it costs, where a rule was broken. Read-only by construction: it shows the run and never acts on it.
-
-> ### One line for the plan. One line for the review. Everything between them is agents.
+The other half is the harness itself. [**harness-dashboard**](https://github.com/ciel69/harness-dashboard) shows what is running, what it costs, and where a rule was broken. It reads and never acts.
 
 <br>
 
 #### 03 · THE PATH
 
-<img src="assets/timeline.png" alt="Scale, not stack: layout one page at a time, then whole e-commerce products, then interfaces for trading platforms, then dashboards with a lot of data, then his own product." width="100%">
+<img src="assets/timeline.png" alt="Scale, not stack: layout one page at a time, then whole e-commerce products, then interfaces for trading platforms, then dashboards with a lot of data, then an own product." width="100%">
 
-Twelve years of interfaces. It started with layout at a small company, one page at a time. Then shops, then interfaces for trading platforms, then dashboards where a lot of data had to stay both fast and readable. Each next product was bigger than the last.
+It started with layout at a small company, one page at a time. Then shops, then interfaces for trading platforms, then dashboards where a lot of data had to stay readable and fast. Each next product was bigger than the last.
 
-The frameworks changed along the way (Vue, React, Angular) and then stopped being a question. What grew with each product was everything around the screen: the server, the schema, the deploy.
+The frameworks changed along the way (Vue, React, Angular) and stopped being a question. What grew with each product was everything around the screen: the server, the schema, the deploy.
 
 Now the product is mine.
 
