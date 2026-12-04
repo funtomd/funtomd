@@ -29,11 +29,11 @@ In autumn 2025 I started Kanji Flow as a pet project. It grew into a platform, w
 
 #### 02 · THE PRODUCT
 
-[**Kanji Flow**](https://kanji-flow.online) is a trainer for Japanese you cannot get through by guessing: you draw the kanji by hand and the stroke order is checked; you say the word out loud and you are told which syllable you got wrong.
+[**Kanji Flow**](https://kanji-flow.online) is a trainer for Japanese you cannot get through by guessing: you draw the kanji by hand and the stroke order is checked; you say the word out loud and your pronunciation is checked.
 
 **Stroke order.** You draw it on a canvas; what gets checked is the order of strokes, not whether the outline looks close.
 
-**Voice.** Kana come with audio, and pronunciation is checked at the mora level.
+**Voice.** Kana come with audio, and pronunciation is checked.
 
 **Access.** Browser only. A free tier, with a paid one above it.
 
