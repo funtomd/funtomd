@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-ru-mobile.png">
-  <img src="assets/header-ru.png" alt="AI-инженер, двенадцать лет в профессии. Enterprise, госсектор и рой кодовых агентов." width="100%">
+  <img src="assets/header-ru.png" alt="Двенадцать лет в разработке. Ведущий фронтенд в enterprise и госсекторе, теперь делаю продукты с роем кодовых агентов." width="100%">
 </picture>
 
 <p align="center">

@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-mobile.png">
-  <img src="assets/header.png" alt="AI engineer, twelve years in. Enterprise systems, public sector, and a swarm of coding agents." width="100%">
+  <img src="assets/header.png" alt="Twelve years in software. Frontend lead for enterprise and public sector, now shipping with a swarm of coding agents." width="100%">
 </picture>
 
 <p align="center">
