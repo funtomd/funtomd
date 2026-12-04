@@ -89,7 +89,7 @@ Agentic trading on Bybit perpetuals. LLM roles (`entry_scout`, `position_manager
 
 <p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/harness-dashboard">harness-dashboard</a></strong> · <sub>read-only</sub></p>
 
-The panel over my harness: what is running, what it costs in rubles, where a rule was broken. It never acts on the run.
+A window into my harness: what is running, what it has cost in rubles, and where a rule was broken. It only shows — it does not touch anything.
 
 In Stoa the trading key sits with a deterministic executor: it checks every plan against limits (guard, Gate, KILL) and can stop everything outright. The project README says the rest plainly: no edge survived costs, profitability is not proven.
 
