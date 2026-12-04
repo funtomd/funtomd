@@ -1,6 +1,9 @@
 <p align="right"><sub><b>EN</b> · <a href="README.ru.md">RU</a></sub></p>
 
-<img src="assets/header.png" alt="Frontend lead. Twelve years. Enterprise systems, public sector, and a product of my own." width="100%">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-mobile.png">
+  <img src="assets/header.png" alt="Frontend lead, twelve years in. Enterprise systems, public sector, and a product of my own." width="100%">
+</picture>
 
 <p align="center">
   <img src="https://img.shields.io/badge/experience-12%2B%20years-7C3AED?style=flat-square" alt="12+ years of experience">
@@ -20,7 +23,7 @@ I started in 2014 as a layout developer at a studio in Cherepovets. Then e-comme
 
 Now I lead frontend: architecture, the AngularJS → Angular migration, hiring, mentoring, node services. I answer for both the decisions and the people who make them. You cannot take a system like this offline for a refactor, so "we'll fix it later" is not a plan here.
 
-Since 2024 I have been building my own product, Kanji Flow.
+In autumn 2025 I started Kanji Flow as a pet project. It grew into a platform, with a methodologist building the course content.
 
 <br>
 
@@ -80,10 +83,13 @@ The product's repository is closed. The product is not.
 
 Agent work runs like this: I write the task and the acceptance criteria, agents do the routine, I read the diffs and decide what ships. Rules, estimates and boundaries stay with me.
 
-| Project | What it is |
-|---|---|
-| <img src="https://raw.githubusercontent.com/ciel69/stoatrade/main/docs/brand/stoa/concept-2b-favicon.svg" width="48" alt="Stoa"> **[Stoa](https://github.com/ciel69/stoatrade)**<br><sub>MIT · experimental</sub> | Agentic trading on Bybit perpetuals. LLM roles (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) see market data and a fixed set of exchange tools, and can act only by calling them: they hold no keys and have no file access. |
-| <img src="https://raw.githubusercontent.com/ciel69/harness-dashboard/master/web/public/favicon.svg" width="48" alt="Harness dashboard"> **[harness-dashboard](https://github.com/ciel69/harness-dashboard)**<br><sub>read-only</sub> | The panel over my harness: what is running, what it costs in rubles, where a rule was broken. It never acts on the run. |
+<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/stoatrade">Stoa</a></strong> · <sub>MIT · experimental · paper by default</sub></p>
+
+Agentic trading on Bybit perpetuals. LLM roles (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) see market data and a fixed set of exchange tools, and can act only by calling them: they hold no keys and have no file access.
+
+<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/harness-dashboard">harness-dashboard</a></strong> · <sub>read-only</sub></p>
+
+The panel over my harness: what is running, what it costs in rubles, where a rule was broken. It never acts on the run.
 
 In Stoa the trading key sits with a deterministic executor: it checks every plan against limits (guard, Gate, KILL) and can stop everything outright. The project README says the rest plainly: no edge survived costs, profitability is not proven.
 
@@ -103,7 +109,7 @@ In Stoa the trading key sits with a deterministic executor: it checks every plan
 
 **Infrastructure:** Docker, nginx, Linux, git, my own deploy layer.
 
-**Agents:** my own harness, with rules, gates and money per task.
+**Agents:** my own harness around Orca, with rules, gates and money per task.
 
 <br>
 
@@ -121,7 +127,7 @@ In Stoa the trading key sits with a deterministic executor: it checks every plan
   <a href="https://kanji-flow.online"><img src="https://img.shields.io/badge/-kanji--flow.online-7C3AED?style=flat-square" alt="Kanji Flow — the site"></a>
   <a href="https://vk.ru/kanji.flow"><img src="https://img.shields.io/badge/-VK-7C3AED?style=flat-square&logo=vk&logoColor=white" alt="Kanji Flow on VK"></a>
   <a href="https://t.me/KanjiFlow"><img src="https://img.shields.io/badge/-Telegram-7C3AED?style=flat-square&logo=telegram&logoColor=white" alt="Kanji Flow on Telegram"></a>
-  <a href="https://github.com/ciel69"><img src="https://img.shields.io/badge/-GitHub-7C3AED?style=flat-square&logo=github&logoColor=white" alt="GitHub profile"></a>
+  <a href="https://ciel69.github.io/"><img src="https://img.shields.io/badge/-ciel69.github.io-7C3AED?style=flat-square" alt="Personal site"></a>
 </p>
 
 <p align="center"><sub>Novorossiysk, Russia · personal page at <a href="https://vk.ru/siel_phantomhive">vk.ru/siel_phantomhive</a></sub></p>

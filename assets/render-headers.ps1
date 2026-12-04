@@ -34,7 +34,7 @@ function Render($htmlName, $pngName, $w, $h) {
   Write-Output ("{0,-18} {1} bytes" -f $pngName, (Get-Item $png).Length)
 }
 
-Render 'header.html'    'header.png'    1012 252
-Render 'header-ru.html' 'header-ru.png' 1012 252
-Render 'career.html'    'career.png'    1012 170
-Render 'career-ru.html' 'career-ru.png' 1012 170
+Render 'header.html'         'header.png'         1012 252
+Render 'header-ru.html'      'header-ru.png'      1012 252
+Render 'header-mobile.html'  'header-mobile.png'  586 300
+Render 'header-ru-mobile.html' 'header-ru-mobile.png' 586 300

@@ -1,6 +1,9 @@
 <p align="right"><sub><b>RU</b> · <a href="README.md">EN</a></sub></p>
 
-<img src="assets/header-ru.png" alt="Ведущий фронтенд, двенадцать лет в профессии. Enterprise, госсектор и один свой продукт." width="100%">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-ru-mobile.png">
+  <img src="assets/header-ru.png" alt="Ведущий фронтенд, двенадцать лет в профессии. Enterprise, госсектор и один свой продукт." width="100%">
+</picture>
 
 <p align="center">
   <img src="https://img.shields.io/badge/%D0%BE%D0%BF%D1%8B%D1%82-12%2B%20%D0%BB%D0%B5%D1%82-7C3AED?style=flat-square" alt="12+ лет опыта">
@@ -8,11 +11,9 @@
   <img src="https://img.shields.io/badge/%D1%80%D0%BE%D0%BB%D1%8C-lead-7C3AED?style=flat-square" alt="Lead">
 </p>
 
-<h3 align="center">Выучить японский я не смог.<br>Научить — получилось.</h3>
+<h3 align="center">Выучить японский я не смог.<br>Сделать тренажёр — получилось.</h3>
 
 <p align="center"><a href="https://kanji-flow.online"><img src="https://kanji-flow.online/new-logo.svg" alt="Kanji Flow" width="200"></a></p>
-
-<br>
 
 <br>
 
@@ -22,7 +23,7 @@
 
 Сейчас веду фронтенд: архитектура, миграция AngularJS → Angular, найм, наставничество, node-сервисы. Отвечаю и за решения, и за людей, которые их делают. На рефакторинг такую систему не остановишь, поэтому «потом поправим» здесь не работает.
 
-С 2024 года параллельно строю свой продукт, Kanji Flow.
+Осенью 2025 начал Kanji Flow как пет-проект. Вырос в платформу, где контент курса собирает методист.
 
 <br>
 
@@ -82,10 +83,13 @@
 
 Работа с агентами устроена так: я пишу задачу и критерии приёмки, агенты делают рутину, я читаю диффы и решаю, что уходит в прод. Правила, оценки и границы остаются моими.
 
-| Проект | Что это |
-|---|---|
-| <img src="https://raw.githubusercontent.com/ciel69/stoatrade/main/docs/brand/stoa/concept-2b-favicon.svg" width="48" alt="Stoa"> **[Stoa](https://github.com/ciel69/stoatrade)**<br><sub>MIT · эксперимент</sub> | Агентная торговля на USDT-перпетуалах Bybit. У LLM-ролей (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) есть рыночные данные и фиксированный набор биржевых инструментов, а действовать они могут только вызовами: ключей и доступа к файлам у них нет. |
-| <img src="https://raw.githubusercontent.com/ciel69/harness-dashboard/master/web/public/favicon.svg" width="48" alt="Harness dashboard"> **[harness-dashboard](https://github.com/ciel69/harness-dashboard)**<br><sub>только чтение</sub> | Панель над моим harness: что запущено, сколько это стоит в рублях, где нарушено правило. В сам прогон она не вмешивается. |
+<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/stoatrade">Stoa</a></strong> · <sub>MIT · эксперимент · paper по умолчанию</sub></p>
+
+Агентная торговля на USDT-перпетуалах Bybit. У LLM-ролей (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) есть рыночные данные и фиксированный набор биржевых инструментов, а действовать они могут только вызовами: ключей и доступа к файлам у них нет.
+
+<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/harness-dashboard">harness-dashboard</a></strong> · <sub>только чтение</sub></p>
+
+Панель над моим harness: что запущено, сколько это стоит в рублях, где нарушено правило. В сам прогон она не вмешивается.
 
 В Stoa торговый ключ держит детерминированный исполнитель: он сверяет каждый план с лимитами (guard, Gate, KILL) и может остановить всё сразу. Про остальное честно сказано в README проекта: edge, который выживает после издержек, не нашёлся, прибыльность не доказана.
 
@@ -105,7 +109,7 @@
 
 **Инфраструктура:** Docker, nginx, Linux, git, свой слой деплоя.
 
-**Агенты:** свой harness с правилами, гейтами и учётом денег по задачам.
+**Агенты:** свой harness вокруг Orca с правилами, гейтами и учётом денег по задачам.
 
 <br>
 
@@ -123,7 +127,7 @@
   <a href="https://kanji-flow.online"><img src="https://img.shields.io/badge/-kanji--flow.online-7C3AED?style=flat-square" alt="Kanji Flow — сайт"></a>
   <a href="https://vk.ru/kanji.flow"><img src="https://img.shields.io/badge/-VK-7C3AED?style=flat-square&logo=vk&logoColor=white" alt="Kanji Flow во ВКонтакте"></a>
   <a href="https://t.me/KanjiFlow"><img src="https://img.shields.io/badge/-Telegram-7C3AED?style=flat-square&logo=telegram&logoColor=white" alt="Kanji Flow в Telegram"></a>
-  <a href="https://github.com/ciel69"><img src="https://img.shields.io/badge/-GitHub-7C3AED?style=flat-square&logo=github&logoColor=white" alt="Профиль на GitHub"></a>
+  <a href="https://ciel69.github.io/"><img src="https://img.shields.io/badge/-ciel69.github.io-7C3AED?style=flat-square" alt="Личный сайт"></a>
 </p>
 
 <p align="center"><sub>Новороссийск, Россия · личная страница: <a href="https://vk.ru/siel_phantomhive">vk.ru/siel_phantomhive</a></sub></p>
