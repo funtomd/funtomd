@@ -83,11 +83,11 @@
 
 Работаю через спеки (SDD): цель, контракты, критерии приёмки и то, что не делаем; спеку проверяет отдельный ревьюер до первой строчки кода. Потом она режется на задачи и волны — каждая задача это кусок той же спеки в своём worktree Orca. Агенты делают рутину, я читаю диффы, мерж сверяется со спекой.
 
-<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/stoatrade">Stoa</a></strong> · <sub>MIT · эксперимент · paper по умолчанию</sub></p>
+<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/stoatrade">Stoa</a></strong> · <sub>MIT · эксперимент · paper по умолчанию · Python · SQLite · Vue 3</sub></p>
 
 Агентная торговля на USDT-перпетуалах Bybit. У LLM-ролей (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) есть рыночные данные и фиксированный набор биржевых инструментов, а действовать они могут только вызовами: ключей и доступа к файлам у них нет.
 
-<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/harness-dashboard">harness-dashboard</a></strong> · <sub>только чтение</sub></p>
+<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/harness-dashboard">harness-dashboard</a></strong> · <sub>только чтение · Python · SQLite · Vue 3</sub></p>
 
 Окно в мой harness: что запущено, сколько это уже стоило в рублях, где нарушено правило. Только показывает — ничего не трогает.
 

@@ -83,11 +83,11 @@ The product's repository is closed. The product is not.
 
 I work spec-first (SDD): goal, contracts, acceptance criteria and non-goals, checked by a separate reviewer before any code. The spec is cut into tasks and waves — each task is a slice of that one spec, in its own Orca worktree. Agents do the routine, I read the diffs, and the merge is checked against the spec.
 
-<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/stoatrade">Stoa</a></strong> · <sub>MIT · experimental · paper by default</sub></p>
+<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/stoatrade">Stoa</a></strong> · <sub>MIT · experimental · paper by default · Python · SQLite · Vue 3</sub></p>
 
 Agentic trading on Bybit perpetuals. LLM roles (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) see market data and a fixed set of exchange tools, and can act only by calling them: they hold no keys and have no file access.
 
-<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/harness-dashboard">harness-dashboard</a></strong> · <sub>read-only</sub></p>
+<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/harness-dashboard">harness-dashboard</a></strong> · <sub>read-only · Python · SQLite · Vue 3</sub></p>
 
 A window into my harness: what is running, what it has cost in rubles, and where a rule was broken. It only shows — it does not touch anything.
 
