@@ -14,7 +14,7 @@
 <h3 align="center">Выучить японский я не смог.<br>Сделать тренажёр — получилось.</h3>
 
 <p align="center">
-  <a href="https://ciel69.github.io/ru/"><img src="assets/logo-light.svg#gh-light-mode-only" alt="Алексей Бухальцов — ciel69" width="200"><img src="assets/logo-dark.svg#gh-dark-mode-only" alt="Алексей Бухальцов — ciel69" width="200"></a>
+  <a href="https://ciel69.github.io/ru/"><img src="assets/logo-card.svg" alt="Алексей Бухальцов — ciel69" width="200"></a>
 </p>
 
 <br>

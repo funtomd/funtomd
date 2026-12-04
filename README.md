@@ -14,7 +14,7 @@
 <h3 align="center">I failed at learning Japanese.<br>Building a trainer worked out better.</h3>
 
 <p align="center">
-  <a href="https://ciel69.github.io/"><img src="assets/logo-light.svg#gh-light-mode-only" alt="Alexie Bukhaltsov — ciel69" width="200"><img src="assets/logo-dark.svg#gh-dark-mode-only" alt="Alexie Bukhaltsov — ciel69" width="200"></a>
+  <a href="https://ciel69.github.io/"><img src="assets/logo-card.svg" alt="Alexie Bukhaltsov — ciel69" width="200"></a>
 </p>
 
 <br>
