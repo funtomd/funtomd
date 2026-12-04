@@ -79,9 +79,9 @@ The product's repository is closed. The product is not.
 
 <br>
 
-#### 04 · BUILDING WITH AGENTS
+#### 04 · SPEC-DRIVEN DEVELOPMENT
 
-Agent work runs like this: I write the task and the acceptance criteria, agents do the routine, I read the diffs and decide what ships. Rules, estimates and boundaries stay with me.
+I work spec-first (SDD): goal, contracts, acceptance criteria and non-goals, checked by a separate reviewer before any code. The spec is cut into tasks and waves — each task is a slice of that one spec, in its own Orca worktree. Agents do the routine, I read the diffs, and the merge is checked against the spec.
 
 <p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/stoatrade">Stoa</a></strong> · <sub>MIT · experimental · paper by default</sub></p>
 
