@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-ru-mobile.png">
-  <img src="assets/header-ru.png" alt="Ведущий фронтенд, двенадцать лет в профессии. Enterprise, госсектор и один свой продукт." width="100%">
+  <img src="assets/header-ru.png" alt="AI-инженер, двенадцать лет в профессии. Enterprise, госсектор и рой кодовых агентов." width="100%">
 </picture>
 
 <p align="center">
   <img src="https://img.shields.io/badge/%D0%BE%D0%BF%D1%8B%D1%82-12%2B%20%D0%BB%D0%B5%D1%82-7C3AED?style=flat-square" alt="12+ лет опыта">
-  <img src="https://img.shields.io/badge/%D1%84%D0%BE%D0%BA%D1%83%D1%81-enterprise%20frontend-7C3AED?style=flat-square" alt="Enterprise frontend">
+  <img src="https://img.shields.io/badge/%D1%84%D0%BE%D0%BA%D1%83%D1%81-AI%20engineering-7C3AED?style=flat-square" alt="AI engineering">
   <img src="https://img.shields.io/badge/%D1%80%D0%BE%D0%BB%D1%8C-lead-7C3AED?style=flat-square" alt="Lead">
 </p>
 
@@ -23,7 +23,9 @@
 
 В 2014 году пришёл верстальщиком в студию в Череповце. Дальше интернет-магазины на 1С-Битрикс, продуктовый фронтенд, а с 2018 года — enterprise и госсектор в интеграторе.
 
-Сейчас веду фронтенд: архитектура, миграция AngularJS → Angular, найм, наставничество, node-сервисы. Отвечаю и за решения, и за людей, которые их делают. На рефакторинг такую систему не остановишь, поэтому «потом поправим» здесь не работает.
+Веду фронтенд: архитектура, миграция AngularJS → Angular, найм, наставничество, node-сервисы. Отвечаю и за решения, и за людей, которые их делают. На рефакторинг такую систему не остановишь, поэтому «потом поправим» здесь не работает.
+
+Сейчас делаю продукты целиком, и деление на фронтенд и бэкенд больше не окупается. Вторая половина работы — harness: агенты в своих worktrees, гейт спеки до первой строчки кода, гейт диффа до мержа и бюджет в рублях на задачу. Спека первична, всё измеряется и всё видно: агента, которого не видно, нельзя контролировать.
 
 Осенью 2025 начал Kanji Flow как пет-проект. Вырос в платформу, где контент курса собирает методист.
 

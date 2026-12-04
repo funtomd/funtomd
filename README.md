@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-mobile.png">
-  <img src="assets/header.png" alt="Frontend lead, twelve years in. Enterprise systems, public sector, and a product of my own." width="100%">
+  <img src="assets/header.png" alt="AI engineer, twelve years in. Enterprise systems, public sector, and a swarm of coding agents." width="100%">
 </picture>
 
 <p align="center">
   <img src="https://img.shields.io/badge/experience-12%2B%20years-7C3AED?style=flat-square" alt="12+ years of experience">
-  <img src="https://img.shields.io/badge/focus-enterprise%20frontend-7C3AED?style=flat-square" alt="Enterprise frontend">
+  <img src="https://img.shields.io/badge/focus-AI%20engineering-7C3AED?style=flat-square" alt="AI engineering">
   <img src="https://img.shields.io/badge/role-lead-7C3AED?style=flat-square" alt="Lead">
 </p>
 
@@ -23,7 +23,9 @@
 
 I started in 2014 as a layout developer at a studio in Cherepovets. Then e-commerce on 1C-Bitrix, product frontend, and from 2018 enterprise and public sector work at an integrator.
 
-Now I lead frontend: architecture, the AngularJS → Angular migration, hiring, mentoring, node services. I answer for both the decisions and the people who make them. You cannot take a system like this offline for a refactor, so "we'll fix it later" is not a plan here.
+I lead frontend: architecture, the AngularJS → Angular migration, hiring, mentoring, node services. I answer for both the decisions and the people who make them. You cannot take a system like this offline for a refactor, so "we'll fix it later" is not a plan here.
+
+Now I build end to end, and the line between frontend and backend no longer earns its keep. The other half of the work is the harness: agents in their own worktrees, a spec gate before the first line of code, a diff gate before any merge, and a budget in rubles per task. Spec-first, measured, visible — an agent you cannot see is an agent you cannot trust.
 
 In autumn 2025 I started Kanji Flow as a pet project. It grew into a platform, with a methodologist building the course content.
 
