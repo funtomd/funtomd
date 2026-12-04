@@ -14,7 +14,7 @@
 <h3 align="center">Выучить японский я не смог.<br>Сделать тренажёр — получилось.</h3>
 
 <p align="center">
-  <a href="https://funtomd.github.io/ru/"><img src="assets/logo-card.svg" alt="Алексей Бухальцов — ciel69" width="200"></a>
+  <a href="https://funtomd.github.io/ru/"><img src="assets/logo-card.svg" alt="Алексей Бухальцов — funtomd" width="200"></a>
 </p>
 
 <br>

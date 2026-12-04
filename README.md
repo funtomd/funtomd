@@ -14,7 +14,7 @@
 <h3 align="center">I failed at learning Japanese.<br>Building a trainer worked out better.</h3>
 
 <p align="center">
-  <a href="https://funtomd.github.io/"><img src="assets/logo-card.svg" alt="Alexie Bukhaltsov — ciel69" width="200"></a>
+  <a href="https://funtomd.github.io/"><img src="assets/logo-card.svg" alt="Alexie Bukhaltsov — funtomd" width="200"></a>
 </p>
 
 <br>
