@@ -14,7 +14,7 @@
 <h3 align="center">Выучить японский я не смог.<br>Сделать тренажёр — получилось.</h3>
 
 <p align="center">
-  <a href="https://ciel69.github.io/ru/"><img src="assets/logo-card.svg" alt="Алексей Бухальцов — ciel69" width="200"></a>
+  <a href="https://funtomd.github.io/ru/"><img src="assets/logo-card.svg" alt="Алексей Бухальцов — ciel69" width="200"></a>
 </p>
 
 <br>
@@ -85,11 +85,11 @@
 
 Работаю через спеки (SDD): цель, контракты, критерии приёмки и то, что не делаем; спеку проверяет отдельный ревьюер до первой строчки кода. Потом она режется на задачи и волны — каждая задача это кусок той же спеки в своём worktree Orca. Агенты делают рутину, я читаю диффы, мерж сверяется со спекой.
 
-<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/stoatrade">Stoa</a></strong> · <sub>MIT · эксперимент · paper по умолчанию · Python · SQLite · Vue 3</sub></p>
+<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/stoatrade">Stoa</a></strong> · <sub>MIT · эксперимент · paper по умолчанию · Python · SQLite · Vue 3</sub></p>
 
 Агентная торговля на USDT-перпетуалах Bybit. У LLM-ролей (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) есть рыночные данные и фиксированный набор биржевых инструментов, а действовать они могут только вызовами: ключей и доступа к файлам у них нет.
 
-<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/harness-dashboard">harness-dashboard</a></strong> · <sub>только чтение · Python · SQLite · Vue 3</sub></p>
+<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/harness-dashboard">harness-dashboard</a></strong> · <sub>только чтение · Python · SQLite · Vue 3</sub></p>
 
 Окно в мой harness: что запущено, сколько это уже стоило в рублях, где нарушено правило. Только показывает — ничего не трогает.
 
@@ -129,7 +129,7 @@
   <a href="https://kanji-flow.online"><img src="https://img.shields.io/badge/-kanji--flow.online-7C3AED?style=flat-square" alt="Kanji Flow — сайт"></a>
   <a href="https://vk.ru/kanji.flow"><img src="https://img.shields.io/badge/-VK-7C3AED?style=flat-square&logo=vk&logoColor=white" alt="Kanji Flow во ВКонтакте"></a>
   <a href="https://t.me/KanjiFlow"><img src="https://img.shields.io/badge/-Telegram-7C3AED?style=flat-square&logo=telegram&logoColor=white" alt="Kanji Flow в Telegram"></a>
-  <a href="https://ciel69.github.io/"><img src="https://img.shields.io/badge/-ciel69.github.io-7C3AED?style=flat-square" alt="Личный сайт"></a>
+  <a href="https://funtomd.github.io/"><img src="https://img.shields.io/badge/-funtomd.github.io-7C3AED?style=flat-square" alt="Личный сайт"></a>
 </p>
 
 <p align="center"><sub>Новороссийск, Россия · личная страница: <a href="https://vk.ru/siel_phantomhive">vk.ru/siel_phantomhive</a></sub></p>

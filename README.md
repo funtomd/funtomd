@@ -14,7 +14,7 @@
 <h3 align="center">I failed at learning Japanese.<br>Building a trainer worked out better.</h3>
 
 <p align="center">
-  <a href="https://ciel69.github.io/"><img src="assets/logo-card.svg" alt="Alexie Bukhaltsov — ciel69" width="200"></a>
+  <a href="https://funtomd.github.io/"><img src="assets/logo-card.svg" alt="Alexie Bukhaltsov — ciel69" width="200"></a>
 </p>
 
 <br>
@@ -85,11 +85,11 @@ The product's repository is closed. The product is not.
 
 I work spec-first (SDD): goal, contracts, acceptance criteria and non-goals, checked by a separate reviewer before any code. The spec is cut into tasks and waves — each task is a slice of that one spec, in its own Orca worktree. Agents do the routine, I read the diffs, and the merge is checked against the spec.
 
-<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/stoatrade">Stoa</a></strong> · <sub>MIT · experimental · paper by default · Python · SQLite · Vue 3</sub></p>
+<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/stoatrade">Stoa</a></strong> · <sub>MIT · experimental · paper by default · Python · SQLite · Vue 3</sub></p>
 
 Agentic trading on Bybit perpetuals. LLM roles (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) see market data and a fixed set of exchange tools, and can act only by calling them: they hold no keys and have no file access.
 
-<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/ciel69/harness-dashboard">harness-dashboard</a></strong> · <sub>read-only · Python · SQLite · Vue 3</sub></p>
+<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/harness-dashboard">harness-dashboard</a></strong> · <sub>read-only · Python · SQLite · Vue 3</sub></p>
 
 A window into my harness: what is running, what it has cost in rubles, and where a rule was broken. It only shows — it does not touch anything.
 
@@ -129,7 +129,7 @@ In Stoa the trading key sits with a deterministic executor: it checks every plan
   <a href="https://kanji-flow.online"><img src="https://img.shields.io/badge/-kanji--flow.online-7C3AED?style=flat-square" alt="Kanji Flow — the site"></a>
   <a href="https://vk.ru/kanji.flow"><img src="https://img.shields.io/badge/-VK-7C3AED?style=flat-square&logo=vk&logoColor=white" alt="Kanji Flow on VK"></a>
   <a href="https://t.me/KanjiFlow"><img src="https://img.shields.io/badge/-Telegram-7C3AED?style=flat-square&logo=telegram&logoColor=white" alt="Kanji Flow on Telegram"></a>
-  <a href="https://ciel69.github.io/"><img src="https://img.shields.io/badge/-ciel69.github.io-7C3AED?style=flat-square" alt="Personal site"></a>
+  <a href="https://funtomd.github.io/"><img src="https://img.shields.io/badge/-funtomd.github.io-7C3AED?style=flat-square" alt="Personal site"></a>
 </p>
 
 <p align="center"><sub>Novorossiysk, Russia · personal page at <a href="https://vk.ru/siel_phantomhive">vk.ru/siel_phantomhive</a></sub></p>
