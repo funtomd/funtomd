@@ -87,9 +87,9 @@ The product's repository is closed. The product is not.
 
 I work spec-first (SDD): goal, contracts, acceptance criteria and non-goals, checked by a separate reviewer before any code. The spec is cut into tasks and waves — each task is a slice of that one spec, in its own Orca worktree. Agents do the routine, I read the diffs, and the merge is checked against the spec.
 
-<p><img src="assets/speclevel.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/speclevel">speclevel</a></strong> · <sub>open source · npm · MIT · Node</sub></p>
+<p><img src="assets/speclevel.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/speclevel">speclevel</a></strong> · <sub>SDD methodology · open source · npm · MIT · Node</sub></p>
 
-A specification format and a checker for the work AI agents carry out. The structural half of the review runs with no model call and no network: a plan that contradicts itself is refused with a file, a line and a code, and the answer is the same on every run. The same binary hands a worker one task at a time and records what that task changed. The semantic half — the part that needs judgement — stays with the agent.
+This is the method above, published: spec-driven development packaged so an agent can follow it — a specification format, a structural checker and an agent integration. The check runs with no model call and no network: a plan that contradicts itself is refused with a file, a line and a code, and the answer is the same on every run. The same binary hands a worker one task at a time and records what that task changed. The semantic half — the part that needs judgement — stays with the agent.
 
 <p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/stoatrade">Stoa</a></strong> · <sub>MIT · experimental · paper by default · Python · SQLite · Vue 3</sub></p>
 
