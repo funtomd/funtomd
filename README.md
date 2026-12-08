@@ -93,7 +93,7 @@ I work spec-first (SDD): goal, contracts, acceptance criteria and non-goals, che
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| <a href="https://github.com/funtomd/speclevel"><img src="assets/speclevel.svg" width="24" alt="speclevel"></a> **[speclevel](https://github.com/funtomd/speclevel)**<br><sub>MIT · npm</sub> | The method above, published: a spec format and a checker an agent can follow. A plan that contradicts itself is refused with a file, a line and a code — no model call, no network, the same answer on every run. | Node 20+ |
+| <a href="https://github.com/funtomd/speclevel"><img src="assets/speclevel.svg" width="24" alt="speclevel"></a> **[speclevel](https://github.com/funtomd/speclevel)**<br><sub>SDD · MIT · npm</sub> | The method above, published: a spec format and a checker an agent can follow. A plan that contradicts itself is refused with a file, a line and a code — no model call, no network, the same answer on every run. | Node 20+ |
 | <a href="https://github.com/funtomd/stoatrade"><img src="assets/stoa.svg" width="24" alt="Stoa"></a> **[Stoa](https://github.com/funtomd/stoatrade)**<br><sub>MIT · experimental</sub> | Agentic trading on Bybit perpetuals. LLM roles see market data and a fixed set of exchange tools, and can act only by calling them: no keys, no file access. | Python · Vue 3 |
 | <a href="https://github.com/funtomd/harness-dashboard"><img src="assets/harness.svg" width="24" alt="harness-dashboard"></a> **[harness-dashboard](https://github.com/funtomd/harness-dashboard)**<br><sub>read-only</sub> | A window into my harness: what is running, what it has cost in rubles, and where a rule was broken. | Python · Vue 3 |
 
