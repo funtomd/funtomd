@@ -87,23 +87,21 @@
 
 Работаю через спеки (SDD): цель, контракты, критерии приёмки и то, что не делаем; спеку проверяет отдельный ревьюер до первой строчки кода. Потом она режется на задачи и волны — каждая задача это кусок той же спеки в своём worktree Orca. Агенты делают рутину, я читаю диффы, мерж сверяется со спекой.
 
-<p><img src="assets/speclevel.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/speclevel">speclevel</a></strong> · <sub>методология SDD · open source · npm · MIT · Node</sub></p>
+<br>
 
-Это и есть метод, описанный выше, — опубликованный: разработка через спеки, упакованная так, чтобы агент мог ей следовать, — формат спеки, структурная проверка и интеграция с агентом. Проверка идёт без вызова модели и без сети: противоречивый план отклоняется с файлом, строкой и кодом, и ответ одинаков на каждом запуске. Тот же бинарь выдаёт агенту по одной задаче и записывает, что она изменила. Смысловая половина — та, где нужно суждение, — остаётся агенту.
+#### 05 · ПРОЕКТЫ
 
-<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/stoatrade">Stoa</a></strong> · <sub>MIT · эксперимент · paper по умолчанию · Python · SQLite · Vue 3</sub></p>
-
-Агентная торговля на USDT-перпетуалах Bybit. У LLM-ролей (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) есть рыночные данные и фиксированный набор биржевых инструментов, а действовать они могут только вызовами: ключей и доступа к файлам у них нет.
-
-<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/harness-dashboard">harness-dashboard</a></strong> · <sub>только чтение · Python · SQLite · Vue 3</sub></p>
-
-Окно в мой harness: что запущено, сколько это уже стоило в рублях, где нарушено правило. Только показывает — ничего не трогает.
+| Проект | Что это | Стек |
+|:--|:--|:--|
+| <a href="https://github.com/funtomd/speclevel"><img src="assets/speclevel.svg" width="24" alt="speclevel"></a> **[speclevel](https://github.com/funtomd/speclevel)**<br><sub>MIT · npm</sub> | Метод, описанный выше, — опубликованный: формат спеки и проверка, которой может следовать агент. Противоречивый план отклоняется с файлом, строкой и кодом — без вызова модели и без сети, ответ одинаков на каждом запуске. | Node 20+ |
+| <a href="https://github.com/funtomd/stoatrade"><img src="assets/stoa.svg" width="24" alt="Stoa"></a> **[Stoa](https://github.com/funtomd/stoatrade)**<br><sub>MIT · эксперимент</sub> | Агентная торговля на USDT-перпетуалах Bybit. У LLM-ролей есть рыночные данные и фиксированный набор биржевых инструментов, а действовать они могут только вызовами: ключей и доступа к файлам у них нет. | Python · Vue 3 |
+| <a href="https://github.com/funtomd/harness-dashboard"><img src="assets/harness.svg" width="24" alt="harness-dashboard"></a> **[harness-dashboard](https://github.com/funtomd/harness-dashboard)**<br><sub>только чтение</sub> | Окно в мой harness: что запущено, сколько это уже стоило в рублях, где нарушено правило. | Python · Vue 3 |
 
 В Stoa торговый ключ держит детерминированный исполнитель: он сверяет каждый план с лимитами (guard, Gate, KILL) и может остановить всё сразу. Про остальное честно сказано в README проекта: edge, который выживает после издержек, не нашёлся, прибыльность не доказана.
 
 <br>
 
-#### 05 · СТЕК
+#### 06 · СТЕК
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,vue,react,angular,php,html,css,postgres,mysql,redis,docker,nginx,linux,git,graphql,redux,rabbitmq&theme=dark&perline=7" width="420" alt="TypeScript, Node.js, NestJS, Vue, React, Angular, PHP, HTML, CSS, PostgreSQL, MySQL, Redis, Docker, nginx, Linux, Git, GraphQL, Redux, RabbitMQ">
@@ -121,7 +119,7 @@
 
 <br>
 
-#### 06 · ИЕРОГЛИФ НЕДЕЛИ
+#### 07 · ИЕРОГЛИФ НЕДЕЛИ
 
 > ### 進
 >

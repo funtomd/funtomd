@@ -87,23 +87,21 @@ The product's repository is closed. The product is not.
 
 I work spec-first (SDD): goal, contracts, acceptance criteria and non-goals, checked by a separate reviewer before any code. The spec is cut into tasks and waves — each task is a slice of that one spec, in its own Orca worktree. Agents do the routine, I read the diffs, and the merge is checked against the spec.
 
-<p><img src="assets/speclevel.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/speclevel">speclevel</a></strong> · <sub>SDD methodology · open source · npm · MIT · Node</sub></p>
+<br>
 
-This is the method above, published: spec-driven development packaged so an agent can follow it — a specification format, a structural checker and an agent integration. The check runs with no model call and no network: a plan that contradicts itself is refused with a file, a line and a code, and the answer is the same on every run. The same binary hands a worker one task at a time and records what that task changed. The semantic half — the part that needs judgement — stays with the agent.
+#### 05 · PROJECTS
 
-<p><img src="assets/stoa.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/stoatrade">Stoa</a></strong> · <sub>MIT · experimental · paper by default · Python · SQLite · Vue 3</sub></p>
+| Project | What it is | Stack |
+|:--|:--|:--|
+| <a href="https://github.com/funtomd/speclevel"><img src="assets/speclevel.svg" width="24" alt="speclevel"></a> **[speclevel](https://github.com/funtomd/speclevel)**<br><sub>MIT · npm</sub> | The method above, published: a spec format and a checker an agent can follow. A plan that contradicts itself is refused with a file, a line and a code — no model call, no network, the same answer on every run. | Node 20+ |
+| <a href="https://github.com/funtomd/stoatrade"><img src="assets/stoa.svg" width="24" alt="Stoa"></a> **[Stoa](https://github.com/funtomd/stoatrade)**<br><sub>MIT · experimental</sub> | Agentic trading on Bybit perpetuals. LLM roles see market data and a fixed set of exchange tools, and can act only by calling them: no keys, no file access. | Python · Vue 3 |
+| <a href="https://github.com/funtomd/harness-dashboard"><img src="assets/harness.svg" width="24" alt="harness-dashboard"></a> **[harness-dashboard](https://github.com/funtomd/harness-dashboard)**<br><sub>read-only</sub> | A window into my harness: what is running, what it has cost in rubles, and where a rule was broken. | Python · Vue 3 |
 
-Agentic trading on Bybit perpetuals. LLM roles (`entry_scout`, `position_manager`, `reviewer`, `day_auditor`) see market data and a fixed set of exchange tools, and can act only by calling them: they hold no keys and have no file access.
-
-<p><img src="assets/harness.svg" width="32" alt=""> <strong><a href="https://github.com/funtomd/harness-dashboard">harness-dashboard</a></strong> · <sub>read-only · Python · SQLite · Vue 3</sub></p>
-
-A window into my harness: what is running, what it has cost in rubles, and where a rule was broken. It only shows — it does not touch anything.
-
-In Stoa the trading key sits with a deterministic executor: it checks every plan against limits (guard, Gate, KILL) and can stop everything outright. The project README says the rest plainly: no edge survived costs, profitability is not proven.
+In Stoa the trading key sits with a deterministic executor: it checks every plan against limits (guard, Gate, KILL) and can stop everything outright. The README says the rest plainly — no edge survived costs, profitability is not proven.
 
 <br>
 
-#### 05 · THE STACK
+#### 06 · THE STACK
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,vue,react,angular,php,html,css,postgres,mysql,redis,docker,nginx,linux,git,graphql,redux,rabbitmq&theme=dark&perline=7" width="420" alt="TypeScript, Node.js, NestJS, Vue, React, Angular, PHP, HTML, CSS, PostgreSQL, MySQL, Redis, Docker, nginx, Linux, Git, GraphQL, Redux, RabbitMQ">
@@ -121,7 +119,7 @@ In Stoa the trading key sits with a deterministic executor: it checks every plan
 
 <br>
 
-#### 06 · KANJI OF THE WEEK
+#### 07 · KANJI OF THE WEEK
 
 > ### 進
 >
